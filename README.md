@@ -2,7 +2,7 @@
 
 Ce dépôt regroupe six travaux pratiques réalisés en PHP, HTML, CSS et MySQL dans le cadre de l'apprentissage du développement web côté serveur.
 
-## 📚 Liste des travaux pratiques
+## Liste des travaux pratiques
 
 | TP | Sujet | Technologies | Base de données |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Ce dépôt regroupe six travaux pratiques réalisés en PHP, HTML, CSS et MySQL 
 | TP05 | Session | PHP, HTML, CSS, MySQL | Oui |
 | TP06 | Upload de fichiers | PHP, HTML, CSS, MySQL | Oui |
 
-## 🌿 Organisation des branches Git
+## Organisation des branches Git
 
 Chaque TP est disponible dans une branche indépendante :
 
@@ -35,7 +35,7 @@ Avant de commencer, installez :
 - Un navigateur web (Chrome, Firefox, etc.).
 - Un éditeur de code (Visual Studio Code recommandé).
 
-## 🚀 Installation et exécution
+## Installation et exécution
 
 ### 1. Décompresser les fichiers
 
